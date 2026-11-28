@@ -1,0 +1,2248 @@
+{
+ "events": [
+  {
+   "name": "Junior Grand Prix Xi'An 2026",
+   "start": "2026-08-20",
+   "end": "2026-08-22",
+   "city": "XI'AN",
+   "nat": "CHN",
+   "code": "jgpchn2026"
+  },
+  {
+   "name": "Junior Grand Prix Riga 2026",
+   "start": "2026-08-27",
+   "end": "2026-08-29",
+   "city": "Riga",
+   "nat": "LAT",
+   "code": "jgplat2026"
+  },
+  {
+   "name": "Junior Grand Prix Bangkok 2026",
+   "start": "2026-09-03",
+   "end": "2026-09-05",
+   "city": "Bangkok",
+   "nat": "THA",
+   "code": "jgptha2026"
+  },
+  {
+   "name": "Junior Grand Prix Ankara 2026",
+   "start": "2026-09-17",
+   "end": "2026-09-19",
+   "city": "Ankara",
+   "nat": "TUR",
+   "code": "jgptur2026"
+  },
+  {
+   "name": "Junior Grand Prix Batumi 2026",
+   "start": "2026-09-24",
+   "end": "2026-09-26",
+   "city": "Batumi",
+   "nat": "GEO",
+   "code": "jgpgeo2026"
+  },
+  {
+   "name": "Junior Grand Prix Ljubljana 2026",
+   "start": "2026-10-01",
+   "end": "2026-10-03",
+   "city": "Ljubljana",
+   "nat": "SLO",
+   "code": "jgpslo2026"
+  },
+  {
+   "name": "Junior Grand Prix Gdansk 2026",
+   "start": "2026-10-08",
+   "end": "2026-10-10",
+   "city": "Gdansk",
+   "nat": "POL",
+   "code": "jgppol2026"
+  },
+  {
+   "name": "Grand Prix de France 2026",
+   "start": "2026-10-23",
+   "end": "2026-10-25",
+   "city": "Angers",
+   "nat": "FRA",
+   "code": "gpfra2026"
+  },
+  {
+   "name": "Grand Prix Skate Canada International 2026",
+   "start": "2026-10-30",
+   "end": "2026-11-01",
+   "city": "Kelowna, BC",
+   "nat": "CAN",
+   "code": "gpcan2026"
+  },
+  {
+   "name": "Grand Prix Cup of China 2026",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "city": "Shenzhen",
+   "nat": "CHN",
+   "code": "gpchn2026"
+  },
+  {
+   "name": "Grand Prix Skate America 2026",
+   "start": "2026-11-13",
+   "end": "2026-11-15",
+   "city": "Everett, WA",
+   "nat": "USA",
+   "code": "gpusa2026"
+  },
+  {
+   "name": "Grand Prix Finlandia Trophy 2026",
+   "start": "2026-11-20",
+   "end": "2026-11-21",
+   "city": "Helsinki",
+   "nat": "FIN",
+   "code": "gpfin2026"
+  },
+  {
+   "name": "Grand Prix NHK Trophy 2026",
+   "start": "2026-11-27",
+   "end": "2026-11-29",
+   "city": "Tokyo",
+   "nat": "JPN",
+   "code": "gpjpn2026"
+  },
+  {
+   "name": "Grand Prix Final 2026",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "city": "Chongqing",
+   "nat": "CHN",
+   "code": "gpf2026"
+  },
+  {
+   "name": "European Championships 2027",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "city": "Lausanne",
+   "nat": "SUI",
+   "code": "ec2027"
+  },
+  {
+   "name": "Four Continents Championships",
+   "start": "2027-02-10",
+   "end": "2027-02-14",
+   "city": "Almaty",
+   "nat": "KAZ",
+   "code": "fc2027"
+  },
+  {
+   "name": "Junior World Championships 2027",
+   "start": "2027-02-24",
+   "end": "2027-02-28",
+   "city": "Sofia",
+   "nat": "BUL",
+   "code": "wjc2027"
+  },
+  {
+   "name": "World Championships 2027",
+   "start": "2027-03-17",
+   "end": "2027-03-21",
+   "city": "Tampere",
+   "nat": "FIN",
+   "code": "wc2027"
+  },
+  {
+   "name": "World Team Trophy 2027",
+   "start": "2027-04-09",
+   "end": "2027-04-12",
+   "city": "Tokyo",
+   "nat": "JPN",
+   "code": "wtt2027"
+  }
+ ],
+ "results": {
+  "jgpchn2026": {
+   "url": "https://results.isu.org/results/season2627/jgpchn2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Lev LAZAREV",
+       "nat": "AIN2",
+       "pts": "250.21",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yanhao LI",
+       "nat": "NZL",
+       "pts": "230.89",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Daiya EBIHARA",
+       "nat": "JPN",
+       "pts": "219.76",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "3",
+       "name": "Daiya EBIHARA",
+       "nat": "JPN",
+       "pts": "219.76",
+       "s1": "4",
+       "s2": "3"
+      },
+      {
+       "pl": "4",
+       "name": "Hayato OKAZAKI",
+       "nat": "JPN",
+       "pts": "204.50",
+       "s1": "5",
+       "s2": "6"
+      }
+     ],
+     "n": 26
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Sofiia DZEPKA",
+       "nat": "AIN2",
+       "pts": "213.28",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yuxuan LIU",
+       "nat": "CHN",
+       "pts": "189.57",
+       "s1": "3",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Shuxian JIN",
+       "nat": "CHN",
+       "pts": "188.80",
+       "s1": "8",
+       "s2": "2"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "6",
+       "name": "Karin MIYAZAKI",
+       "nat": "JPN",
+       "pts": "180.16",
+       "s1": "2",
+       "s2": "7"
+      },
+      {
+       "pl": "8",
+       "name": "Kaoruko WADA",
+       "nat": "JPN",
+       "pts": "170.39",
+       "s1": "4",
+       "s2": "10"
+      }
+     ],
+     "n": 34
+    },
+    "pairs": {
+     "label": "Junior Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Polina SHESHELEVA / Egor KARNAUKHOV",
+       "nat": "AIN2",
+       "pts": "191.84",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yuxuan CHEN / Yinbo DONG",
+       "nat": "CHN",
+       "pts": "157.52",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Chen Ling WANG / Yong Zheng CHEN",
+       "nat": "CHN",
+       "pts": "134.50",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    },
+    "dance": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mariia FEFELOVA / Artem VALOV",
+       "nat": "AIN2",
+       "pts": "162.16",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Zoe BIANCHI / Daniel BASILE",
+       "nat": "ITA",
+       "pts": "154.25",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Summer HOMICK / Nicholas BUELOW",
+       "nat": "CAN",
+       "pts": "143.68",
+       "s1": "5",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "6",
+       "name": "Ayumi SHIBAYAMA / Tomoki KIMURA",
+       "nat": "JPN",
+       "pts": "140.16",
+       "s1": "9",
+       "s2": "5"
+      }
+     ],
+     "n": 18
+    }
+   }
+  },
+  "jgplat2026": {
+   "url": "https://results.isu.org/results/season2627/jgplat2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Habin CHOI",
+       "nat": "KOR",
+       "pts": "246.41",
+       "s1": "5",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Jaekeun LEE",
+       "nat": "KOR",
+       "pts": "229.77",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Ean WEILER",
+       "nat": "SUI",
+       "pts": "221.73",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "4",
+       "name": "Sena TAKAHASHI",
+       "nat": "JPN",
+       "pts": "213.78",
+       "s1": "1",
+       "s2": "5"
+      }
+     ],
+     "n": 27
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Hana BATH",
+       "nat": "AUS",
+       "pts": "209.07",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Mei OKADA",
+       "nat": "JPN",
+       "pts": "205.47",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Yihan WANG",
+       "nat": "CHN",
+       "pts": "195.03",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Mei OKADA",
+       "nat": "JPN",
+       "pts": "205.47",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "4",
+       "name": "Kei YAMADA",
+       "nat": "JPN",
+       "pts": "191.44",
+       "s1": "5",
+       "s2": "4"
+      }
+     ],
+     "n": 36
+    },
+    "pairs": {
+     "label": "Junior Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Yuxuan CHEN / Yinbo DONG",
+       "nat": "CHN",
+       "pts": "153.51",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Reagan MOSS / Jakub GALBAVY",
+       "nat": "USA",
+       "pts": "145.28",
+       "s1": "2",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Debora Anna COHEN / Lukas VOCHOZKA",
+       "nat": "CZE",
+       "pts": "143.49",
+       "s1": "3",
+       "s2": "2"
+      }
+     ],
+     "jpn": [],
+     "n": 11
+    },
+    "dance": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Dania MOUADEN / Theo BIGOT",
+       "nat": "FRA",
+       "pts": "162.57",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Aneta VACLAVIKOVA / William LISSAUER",
+       "nat": "USA",
+       "pts": "159.04",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Eniko KOBOR / Zoard KOBOR",
+       "nat": "GER",
+       "pts": "142.33",
+       "s1": "3",
+       "s2": "4"
+      }
+     ],
+     "jpn": [],
+     "n": 17
+    }
+   }
+  },
+  "jgptha2026": {
+   "url": "https://results.isu.org/results/season2627/jgptha2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Lev LAZAREV",
+       "nat": "AIN2",
+       "pts": "260.90",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yanhao LI",
+       "nat": "NZL",
+       "pts": "244.68",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Hiro KAEWTATHIP",
+       "nat": "THA",
+       "pts": "229.51",
+       "s1": "3",
+       "s2": "4"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "4",
+       "name": "Taiga NISHINO",
+       "nat": "JPN",
+       "pts": "209.78",
+       "s1": "13",
+       "s2": "3"
+      },
+      {
+       "pl": "5",
+       "name": "Shun UEMURA",
+       "nat": "JPN",
+       "pts": "209.73",
+       "s1": "4",
+       "s2": "6"
+      }
+     ],
+     "n": 28
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Sofiia DZEPKA",
+       "nat": "AIN2",
+       "pts": "205.73",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Sumika KANAZAWA",
+       "nat": "JPN",
+       "pts": "202.79",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Lia CHO",
+       "nat": "CAN",
+       "pts": "192.75",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Sumika KANAZAWA",
+       "nat": "JPN",
+       "pts": "202.79",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "8",
+       "name": "Rena UEZONO",
+       "nat": "JPN",
+       "pts": "166.00",
+       "s1": "9",
+       "s2": "8"
+      }
+     ],
+     "n": 38
+    },
+    "pairs": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mariia FEFELOVA / Artem VALOV",
+       "nat": "AIN2",
+       "pts": "166.09",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Zoe BIANCHI / Daniel BASILE",
+       "nat": "ITA",
+       "pts": "160.28",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Lea HIENNE / Louis VARESCON",
+       "nat": "FRA",
+       "pts": "149.03",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 17
+    }
+   }
+  },
+  "jgptur2026": {
+   "url": "https://results.isu.org/results/season2627/jgptur2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Daiya EBIHARA",
+       "nat": "JPN",
+       "pts": "216.66",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yehor KURTSEV",
+       "nat": "UKR",
+       "pts": "201.95",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Habin CHOI",
+       "nat": "KOR",
+       "pts": "194.89",
+       "s1": "3",
+       "s2": "4"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Daiya EBIHARA",
+       "nat": "JPN",
+       "pts": "216.66",
+       "s1": "1",
+       "s2": "1"
+      }
+     ],
+     "n": 33
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mei OKADA",
+       "nat": "JPN",
+       "pts": "206.38",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Shuxian JIN",
+       "nat": "CHN",
+       "pts": "194.50",
+       "s1": "3",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Stefania GLADKI",
+       "nat": "FRA",
+       "pts": "179.64",
+       "s1": "7",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Mei OKADA",
+       "nat": "JPN",
+       "pts": "206.38",
+       "s1": "1",
+       "s2": "1"
+      }
+     ],
+     "n": 39
+    },
+    "pairs": {
+     "label": "Junior Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Taisiia GUSEVA / Daniil OVCHINNIKOV",
+       "nat": "AIN2",
+       "pts": "196.91",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Polina SHESHELEVA / Egor KARNAUKHOV",
+       "nat": "AIN2",
+       "pts": "190.79",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Anita MAPELLI / Noah QUESADA GRAU",
+       "nat": "ESP",
+       "pts": "154.07",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 15
+    },
+    "dance": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
+       "nat": "USA",
+       "pts": "163.43",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Dania MOUADEN / Theo BIGOT",
+       "nat": "FRA",
+       "pts": "159.39",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Xinyu CHEN / Gordei CHITIPAKHOVIAN",
+       "nat": "USA",
+       "pts": "151.18",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 20
+    }
+   }
+  },
+  "jgpgeo2026": {
+   "url": "https://results.isu.org/results/season2627/jgpgeo2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ean WEILER",
+       "nat": "SUI",
+       "pts": "221.72",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Hayato OKAZAKI",
+       "nat": "JPN",
+       "pts": "217.27",
+       "s1": "7",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Sena TAKAHASHI",
+       "nat": "JPN",
+       "pts": "214.87",
+       "s1": "1",
+       "s2": "5"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Hayato OKAZAKI",
+       "nat": "JPN",
+       "pts": "217.27",
+       "s1": "7",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Sena TAKAHASHI",
+       "nat": "JPN",
+       "pts": "214.87",
+       "s1": "1",
+       "s2": "5"
+      }
+     ],
+     "n": 26
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Yihan WANG",
+       "nat": "CHN",
+       "pts": "201.82",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Sophia SHIFRIN",
+       "nat": "ISR",
+       "pts": "196.29",
+       "s1": "4",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Stefania GLADKI",
+       "nat": "FRA",
+       "pts": "189.92",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "4",
+       "name": "Kei YAMADA",
+       "nat": "JPN",
+       "pts": "186.99",
+       "s1": "2",
+       "s2": "6"
+      }
+     ],
+     "n": 35
+    },
+    "pairs": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
+       "nat": "FRA",
+       "pts": "160.97",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Darya GRIMM / Grigorii RODIN",
+       "nat": "GER",
+       "pts": "156.55",
+       "s1": "3",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Xinyu CHEN / Gordei CHITIPAKHOVIAN",
+       "nat": "USA",
+       "pts": "153.65",
+       "s1": "2",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 18
+    }
+   }
+  },
+  "jgpslo2026": {
+   "url": "https://results.isu.org/results/season2627/jgpslo2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Hiro KAEWTATHIP",
+       "nat": "THA",
+       "pts": "233.73",
+       "s1": "3",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Jaekeun LEE",
+       "nat": "KOR",
+       "pts": "228.75",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Taiga NISHINO",
+       "nat": "JPN",
+       "pts": "227.28",
+       "s1": "2",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "3",
+       "name": "Taiga NISHINO",
+       "nat": "JPN",
+       "pts": "227.28",
+       "s1": "2",
+       "s2": "3"
+      }
+     ],
+     "n": 23
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Hana BATH",
+       "nat": "AUS",
+       "pts": "198.86",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yuxuan LIU",
+       "nat": "CHN",
+       "pts": "188.04",
+       "s1": "1",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Leandra TZIMPOUKAKIS",
+       "nat": "SUI",
+       "pts": "176.19",
+       "s1": "5",
+       "s2": "2"
+      }
+     ],
+     "jpn": [],
+     "n": 36
+    },
+    "pairs": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Darya GRIMM / Grigorii RODIN",
+       "nat": "GER",
+       "pts": "169.40",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
+       "nat": "FRA",
+       "pts": "164.00",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Aneta VACLAVIKOVA / William LISSAUER",
+       "nat": "USA",
+       "pts": "159.05",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 17
+    }
+   }
+  },
+  "jgppol2026": {
+   "url": "https://results.isu.org/results/season2627/jgppol2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Junior Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Denis KROUGLOV",
+       "nat": "BEL",
+       "pts": "228.64",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Janis ZNOTINS",
+       "nat": "LAT",
+       "pts": "206.56",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Yehor KURTSEV",
+       "nat": "UKR",
+       "pts": "198.84",
+       "s1": "3",
+       "s2": "4"
+      }
+     ],
+     "jpn": [],
+     "n": 26
+    },
+    "women": {
+     "label": "Junior Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Sumika KANAZAWA",
+       "nat": "JPN",
+       "pts": "196.37",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Lia CHO",
+       "nat": "CAN",
+       "pts": "195.76",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Elisabeth DIBBERN",
+       "nat": "SUI",
+       "pts": "189.11",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Sumika KANAZAWA",
+       "nat": "JPN",
+       "pts": "196.37",
+       "s1": "2",
+       "s2": "1"
+      }
+     ],
+     "n": 36
+    },
+    "pairs": {
+     "label": "Junior Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Anita MAPELLI / Noah QUESADA GRAU",
+       "nat": "ESP",
+       "pts": "166.81",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Zlata KAMALOVA / Danil PANOV",
+       "nat": "GEO",
+       "pts": "163.95",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Rui GUO / Yiwen ZHANG",
+       "nat": "CHN",
+       "pts": "151.91",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 14
+    },
+    "dance": {
+     "label": "Junior Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Arianna SOLDATI / Nicholas TAGLIABUE",
+       "nat": "ITA",
+       "pts": "154.22",
+       "s1": "2",
+       "s2": "3"
+      },
+      {
+       "pl": "2",
+       "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
+       "nat": "USA",
+       "pts": "153.03",
+       "s1": "1",
+       "s2": "6"
+      },
+      {
+       "pl": "3",
+       "name": "Melissa CACHOVA / Ivan MOROZOV",
+       "nat": "ITA",
+       "pts": "151.10",
+       "s1": "4",
+       "s2": "1"
+      }
+     ],
+     "jpn": [],
+     "n": 20
+    }
+   }
+  },
+  "gpfra2026": {
+   "url": "https://results.isu.org/results/season2627/gpfra2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Adam SIAO HIM FA",
+       "nat": "FRA",
+       "pts": "284.24",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Kao MIURA",
+       "nat": "JPN",
+       "pts": "247.96",
+       "s1": "9",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Minkyu SEO",
+       "nat": "KOR",
+       "pts": "244.90",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Kao MIURA",
+       "nat": "JPN",
+       "pts": "247.96",
+       "s1": "9",
+       "s2": "2"
+      },
+      {
+       "pl": "5",
+       "name": "Sota YAMAMOTO",
+       "nat": "JPN",
+       "pts": "224.24",
+       "s1": "8",
+       "s2": "4"
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ami NAKAI",
+       "nat": "JPN",
+       "pts": "219.74",
+       "s1": "3",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Anastasiia GUBANOVA",
+       "nat": "GEO",
+       "pts": "202.82",
+       "s1": "2",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Lara Naki GUTMANN",
+       "nat": "ITA",
+       "pts": "202.37",
+       "s1": "5",
+       "s2": "2"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Ami NAKAI",
+       "nat": "JPN",
+       "pts": "219.74",
+       "s1": "3",
+       "s2": "1"
+      },
+      {
+       "pl": "4",
+       "name": "Yuna AOKI",
+       "nat": "JPN",
+       "pts": "200.62",
+       "s1": "1",
+       "s2": "5"
+      },
+      {
+       "pl": "6",
+       "name": "Rion SUMIYOSHI",
+       "nat": "JPN",
+       "pts": "190.70",
+       "s1": "8",
+       "s2": "4"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Anastasiia METELKINA / Luka BERULAVA",
+       "nat": "GEO",
+       "pts": "204.65",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Aleksandra BOIKOVA / Dmitrii KOZLOVSKII",
+       "nat": "AIN2",
+       "pts": "197.66",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Annika HOCKE / Robert KUNKEL",
+       "nat": "GER",
+       "pts": "179.74",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
+       "nat": "FRA",
+       "pts": "207.57",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Diana DAVIS / Gleb SMOLKIN",
+       "nat": "GEO",
+       "pts": "193.93",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Christina CARREIRA / Anthony PONOMARENKO",
+       "nat": "USA",
+       "pts": "189.36",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    }
+   }
+  },
+  "gpcan2026": {
+   "url": "https://results.isu.org/results/season2627/gpcan2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Kevin AYMOZ",
+       "nat": "FRA",
+       "pts": "258.43",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Rio NAKATA",
+       "nat": "JPN",
+       "pts": "249.25",
+       "s1": "1",
+       "s2": "4"
+      },
+      {
+       "pl": "3",
+       "name": "Mihhail SELEVKO",
+       "nat": "EST",
+       "pts": "248.66",
+       "s1": "5",
+       "s2": "1"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Rio NAKATA",
+       "nat": "JPN",
+       "pts": "249.25",
+       "s1": "1",
+       "s2": "4"
+      },
+      {
+       "pl": "6",
+       "name": "Kazuki TOMONO",
+       "nat": "JPN",
+       "pts": "222.85",
+       "s1": "3",
+       "s2": "8"
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mao SHIMADA",
+       "nat": "JPN",
+       "pts": "235.44",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Niina PETROKINA",
+       "nat": "EST",
+       "pts": "221.07",
+       "s1": "3",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Isabeau LEVITO",
+       "nat": "USA",
+       "pts": "212.22",
+       "s1": "2",
+       "s2": "6"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Mao SHIMADA",
+       "nat": "JPN",
+       "pts": "235.44",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "4",
+       "name": "Saki MIYAKE",
+       "nat": "JPN",
+       "pts": "210.09",
+       "s1": "4",
+       "s2": "4"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Lia PEREIRA / Trennt MICHAUD",
+       "nat": "CAN",
+       "pts": "202.17",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Alisa EFIMOVA / Misha MITROFANOV",
+       "nat": "USA",
+       "pts": "191.90",
+       "s1": "2",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Oxana VOUILLAMOZ / Tom BOUVART",
+       "nat": "SUI",
+       "pts": "183.12",
+       "s1": "4",
+       "s2": "2"
+      }
+     ],
+     "jpn": [],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Lilah FEAR / Lewis GIBSON",
+       "nat": "GBR",
+       "pts": "201.17",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Evgeniia LOPAREVA / Geoffrey BRISSAUD",
+       "nat": "FRA",
+       "pts": "192.95",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Caroline GREEN / Michael PARSONS",
+       "nat": "USA",
+       "pts": "186.02",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    }
+   }
+  },
+  "gpchn2026": {
+   "url": "https://results.isu.org/results/season2627/gpchn2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Kao MIURA",
+       "nat": "JPN",
+       "pts": "293.25",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Vladislav DIKIDZHI",
+       "nat": "AIN2",
+       "pts": "282.44",
+       "s1": "4",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Evgeni SEMENENKO",
+       "nat": "AIN2",
+       "pts": "281.62",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Kao MIURA",
+       "nat": "JPN",
+       "pts": "293.25",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "4",
+       "name": "Shun SATO",
+       "nat": "JPN",
+       "pts": "277.20",
+       "s1": "2",
+       "s2": "4"
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mone CHIBA",
+       "nat": "JPN",
+       "pts": "224.48",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Alexandra IGNATOVA",
+       "nat": "AIN2",
+       "pts": "221.27",
+       "s1": "3",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Haein LEE",
+       "nat": "KOR",
+       "pts": "210.79",
+       "s1": "6",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Mone CHIBA",
+       "nat": "JPN",
+       "pts": "224.48",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "6",
+       "name": "Mako YAMASHITA",
+       "nat": "JPN",
+       "pts": "193.32",
+       "s1": "5",
+       "s2": "7"
+      },
+      {
+       "pl": "11",
+       "name": "Rinka WATANABE",
+       "nat": "JPN",
+       "pts": "154.86",
+       "s1": "11",
+       "s2": "11"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Anastasia MISHINA / Aleksandr GALLIAMOV",
+       "nat": "AIN2",
+       "pts": "209.84",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Anastasiia METELKINA / Luka BERULAVA",
+       "nat": "GEO",
+       "pts": "198.27",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
+       "nat": "JPN",
+       "pts": "181.50",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "3",
+       "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
+       "nat": "JPN",
+       "pts": "181.50",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Lilah FEAR / Lewis GIBSON",
+       "nat": "GBR",
+       "pts": "194.93",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Diana DAVIS / Gleb SMOLKIN",
+       "nat": "GEO",
+       "pts": "193.54",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Olivia SMART / Tim DIECK",
+       "nat": "ESP",
+       "pts": "178.30",
+       "s1": "5",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    }
+   }
+  },
+  "gpusa2026": {
+   "url": "https://results.isu.org/results/season2627/gpusa2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ilia MALININ",
+       "nat": "USA",
+       "pts": "284.31",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Daniel GRASSL",
+       "nat": "ITA",
+       "pts": "274.73",
+       "s1": "4",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Tamir KUPERMAN",
+       "nat": "ISR",
+       "pts": "248.55",
+       "s1": "7",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "7",
+       "name": "Sota YAMAMOTO",
+       "nat": "JPN",
+       "pts": "231.34",
+       "s1": "2",
+       "s2": "10"
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ami NAKAI",
+       "nat": "JPN",
+       "pts": "236.81",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Alexandra IGNATOVA",
+       "nat": "AIN2",
+       "pts": "213.90",
+       "s1": "2",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Rino MATSUIKE",
+       "nat": "JPN",
+       "pts": "211.63",
+       "s1": "5",
+       "s2": "2"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Ami NAKAI",
+       "nat": "JPN",
+       "pts": "236.81",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "3",
+       "name": "Rino MATSUIKE",
+       "nat": "JPN",
+       "pts": "211.63",
+       "s1": "5",
+       "s2": "2"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Minerva Fabienne HASE / Nikita VOLODIN",
+       "nat": "GER",
+       "pts": "200.79",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Alisa EFIMOVA / Misha MITROFANOV",
+       "nat": "USA",
+       "pts": "191.79",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Katie McBEATH / Balazs NAGY",
+       "nat": "USA",
+       "pts": "187.13",
+       "s1": "5",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Emilea ZINGAS / Vadym KOLESNIK",
+       "nat": "USA",
+       "pts": "201.88",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Evgeniia LOPAREVA / Geoffrey BRISSAUD",
+       "nat": "FRA",
+       "pts": "195.28",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Katerina MRAZKOVA / Daniel MRAZEK",
+       "nat": "CZE",
+       "pts": "190.88",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    }
+   }
+  },
+  "gpfin2026": {
+   "url": "https://results.isu.org/results/season2627/gpfin2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mihhail SELEVKO",
+       "nat": "EST",
+       "pts": "254.99",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Andreas NORDEBACK",
+       "nat": "SWE",
+       "pts": "240.94",
+       "s1": "3",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Kazuki TOMONO",
+       "nat": "JPN",
+       "pts": "237.75",
+       "s1": "5",
+       "s2": "4"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "3",
+       "name": "Kazuki TOMONO",
+       "nat": "JPN",
+       "pts": "237.75",
+       "s1": "5",
+       "s2": "4"
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Mao SHIMADA",
+       "nat": "JPN",
+       "pts": "229.49",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Niina PETROKINA",
+       "nat": "EST",
+       "pts": "214.06",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Isabeau LEVITO",
+       "nat": "USA",
+       "pts": "207.19",
+       "s1": "6",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "1",
+       "name": "Mao SHIMADA",
+       "nat": "JPN",
+       "pts": "229.49",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "7",
+       "name": "Rion SUMIYOSHI",
+       "nat": "JPN",
+       "pts": "179.87",
+       "s1": "8",
+       "s2": "8"
+      },
+      {
+       "pl": "10",
+       "name": "Rinka WATANABE",
+       "nat": "JPN",
+       "pts": "162.80",
+       "s1": "11",
+       "s2": "9"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Annika HOCKE / Robert KUNKEL",
+       "nat": "GER",
+       "pts": "196.40",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "2",
+       "name": "Lia PEREIRA / Trennt MICHAUD",
+       "nat": "CAN",
+       "pts": "195.28",
+       "s1": "1",
+       "s2": "3"
+      },
+      {
+       "pl": "3",
+       "name": "Audrey SHIN / Spencer Akira HOWE",
+       "nat": "USA",
+       "pts": "193.18",
+       "s1": "4",
+       "s2": "1"
+      }
+     ],
+     "jpn": [],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
+       "nat": "FRA",
+       "pts": "212.91",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Juulia TURKKILA / Matthias VERSLUIS",
+       "nat": "FIN",
+       "pts": "190.88",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Oona BROWN / Gage BROWN",
+       "nat": "USA",
+       "pts": "187.97",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [],
+     "n": 10
+    }
+   }
+  },
+  "gpjpn2026": {
+   "url": "https://results.isu.org/results/season2627/gpjpn2026/index.htm",
+   "cats": {
+    "men": {
+     "label": "Men",
+     "final": false,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Ilia MALININ",
+       "nat": "USA",
+       "pts": "114.81",
+       "s1": "1",
+       "s2": ""
+      },
+      {
+       "pl": "2",
+       "name": "Shun SATO",
+       "nat": "JPN",
+       "pts": "96.78",
+       "s1": "2",
+       "s2": ""
+      },
+      {
+       "pl": "3",
+       "name": "Kevin AYMOZ",
+       "nat": "FRA",
+       "pts": "94.15",
+       "s1": "3",
+       "s2": ""
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Shun SATO",
+       "nat": "JPN",
+       "pts": "96.78",
+       "s1": "2",
+       "s2": ""
+      },
+      {
+       "pl": "10",
+       "name": "Rio NAKATA",
+       "nat": "JPN",
+       "pts": "82.62",
+       "s1": "10",
+       "s2": ""
+      },
+      {
+       "pl": "11",
+       "name": "Nozomu YOSHIOKA",
+       "nat": "JPN",
+       "pts": "79.40",
+       "s1": "11",
+       "s2": ""
+      }
+     ],
+     "n": 12
+    },
+    "women": {
+     "label": "Women",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Jia SHIN",
+       "nat": "KOR",
+       "pts": "220.84",
+       "s1": "2",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Mone CHIBA",
+       "nat": "JPN",
+       "pts": "214.57",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Young YOU",
+       "nat": "KOR",
+       "pts": "199.99",
+       "s1": "4",
+       "s2": "4"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Mone CHIBA",
+       "nat": "JPN",
+       "pts": "214.57",
+       "s1": "1",
+       "s2": "2"
+      },
+      {
+       "pl": "4",
+       "name": "Yuna AOKI",
+       "nat": "JPN",
+       "pts": "198.98",
+       "s1": "6",
+       "s2": "3"
+      },
+      {
+       "pl": "6",
+       "name": "Mako YAMASHITA",
+       "nat": "JPN",
+       "pts": "190.85",
+       "s1": "5",
+       "s2": "8"
+      }
+     ],
+     "n": 12
+    },
+    "pairs": {
+     "label": "Pairs",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Minerva Fabienne HASE / Nikita VOLODIN",
+       "nat": "GER",
+       "pts": "213.08",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
+       "nat": "JPN",
+       "pts": "195.69",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Karina AKOPOVA / Nikita RAKHMANIN",
+       "nat": "ARM",
+       "pts": "178.39",
+       "s1": "3",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "2",
+       "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
+       "nat": "JPN",
+       "pts": "195.69",
+       "s1": "2",
+       "s2": "2"
+      }
+     ],
+     "n": 8
+    },
+    "dance": {
+     "label": "Ice Dance",
+     "final": true,
+     "top": [
+      {
+       "pl": "1",
+       "name": "Emilea ZINGAS / Vadym KOLESNIK",
+       "nat": "USA",
+       "pts": "203.29",
+       "s1": "1",
+       "s2": "1"
+      },
+      {
+       "pl": "2",
+       "name": "Christina CARREIRA / Anthony PONOMARENKO",
+       "nat": "USA",
+       "pts": "196.88",
+       "s1": "2",
+       "s2": "2"
+      },
+      {
+       "pl": "3",
+       "name": "Olivia SMART / Tim DIECK",
+       "nat": "ESP",
+       "pts": "186.47",
+       "s1": "4",
+       "s2": "3"
+      }
+     ],
+     "jpn": [
+      {
+       "pl": "7",
+       "name": "Ikura KUSHIDA / Koshiro SHIMADA",
+       "nat": "JPN",
+       "pts": "161.34",
+       "s1": "7",
+       "s2": "7"
+      },
+      {
+       "pl": "8",
+       "name": "Rika KIHIRA / Shingo NISHIYAMA",
+       "nat": "JPN",
+       "pts": "154.58",
+       "s1": "8",
+       "s2": "8"
+      },
+      {
+       "pl": "WD",
+       "name": "Utana YOSHIDA / Masaya MORITA",
+       "nat": "JPN",
+       "pts": "",
+       "s1": "",
+       "s2": ""
+      }
+     ],
+     "n": 10
+    }
+   }
+  }
+ },
+ "news": [
+  {
+   "id": "318",
+   "date": "2026-11-27",
+   "title": "ISU グランプリ NHK杯国際フィギュアスケート競技大会 欠場のお知らせ（吉田唄菜・森田真沙也組）",
+   "url": "https://www.skatingjapan.or.jp/whatsnew/detail.php?id=318"
+  },
+  {
+   "id": "317",
+   "date": "2026-11-23",
+   "title": "第95回全日本フィギュアスケート選手権大会 推薦選手・予選通過選手",
+   "url": "https://www.skatingjapan.or.jp/whatsnew/detail.php?id=317"
+  }
+ ],
+ "notes": [
+  {
+   "date": "2026-11-28",
+   "text": "スケート.jp を開設しました。大会の日程と結果は ISU と日本スケート連盟の公式の発表から毎朝更新します。"
+  }
+ ],
+ "updated": "2026-11-28"
+}
