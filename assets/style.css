@@ -23,7 +23,7 @@ h3{font-size:18px;margin:24px 0 8px}
 .lead{font-size:17px;color:var(--ink)}
 .meta{font-size:13px;color:var(--sub);margin:4px 0 14px}
 .points{background:var(--card);border:2px solid var(--ice2);border-radius:var(--r);padding:14px 16px;margin:18px 0}
-.points b{display:block;color:var(--deep);margin-bottom:6px}
+.points>b{display:block;color:var(--deep);margin-bottom:6px}
 .points ul{margin:0;padding:0;list-style:none}
 .points li{padding:6px 0 6px 30px;position:relative;border-top:1px dashed var(--line)}
 .points li:first-child{border-top:0}
@@ -90,3 +90,34 @@ footer .small{font-size:12px;opacity:.8;line-height:1.7}
 @media(min-width:720px){h1{font-size:30px}.cards{grid-template-columns:1fr 1fr 1fr}.toc a{flex:1 1 calc(33% - 8px)}.next{grid-template-columns:1fr 1fr}.hero{margin:0}.hero img{border-radius:0 0 var(--r) var(--r)}}
 @media(max-width:560px){.cardify thead{display:none}.cardify tr{display:block;border-top:2px solid var(--ice2);padding:6px 0}.cardify tbody tr:nth-child(even) td{background:none}.cardify td{display:flex;gap:10px;border-top:0;padding:4px 12px}.cardify td:before{content:attr(data-label);flex:0 0 6.2em;font-weight:700;color:var(--sub);font-size:13px}.cardify td:first-child{font-weight:700;color:var(--deep)}}
 .live{margin:10px 0 6px}.live .tbl td{font-size:13.5px}
+.hi{display:inline-flex;flex:none;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(150deg,var(--blue),var(--deep));color:#fff}
+.hi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+h2.ih{display:flex;align-items:center;gap:10px;border-left:0;background:linear-gradient(90deg,var(--ice),#fff);border:1px solid var(--ice2)}
+.blk{margin:0 0 8px}
+.sec-lead p{font-size:16.5px;margin:10px 0 12px;padding:0 2px}
+.pgrid{display:grid;gap:10px;margin:10px 0 14px;counter-reset:pc}
+.pc{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px 12px 44px;box-shadow:0 2px 0 rgba(11,58,110,.05);counter-increment:pc}
+.pc p{margin:0}
+.pc .pn:before{content:counter(pc);position:absolute;left:12px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--ice2);color:var(--deep);font-size:12px;font-weight:800;text-align:center;line-height:22px}
+.pc .chkbox{margin:0}
+.chkbox{display:flex;gap:10px;align-items:flex-start;background:#eef7ff;border:1px solid #bcdcf5;border-left:5px solid var(--blue);border-radius:12px;padding:10px 12px;margin:12px 0}
+.chkbox p{margin:0;font-size:15px}
+.chkbox .hi{width:28px;height:28px;border-radius:50%}
+.chkbox .hi svg{width:17px;height:17px}
+b.num{white-space:nowrap;color:var(--deep);background:linear-gradient(transparent 58%,#cfeafa 58%);font-weight:800;padding:0 1px}
+ol.steps.flow li{border-left:4px solid var(--blue)}
+ol.steps.flow li:not(:last-child):after{content:"";position:absolute;left:24px;bottom:-11px;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-top:9px solid var(--blue);z-index:1}
+ul.chk.grid{display:grid;gap:8px}
+ul.chk.grid li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+ul.chk.grid li:before{content:none}
+ul.chk.grid .hi{width:24px;height:24px;border-radius:50%;background:var(--blue)}
+ul.chk.grid .hi svg{width:15px;height:15px;stroke-width:2.6}
+.points>b .hi{width:26px;height:26px;border-radius:8px;vertical-align:-7px;margin-right:6px;background:var(--gold)}
+.points>b .hi svg{width:16px;height:16px}
+.points ul.ptgrid{display:grid;gap:8px}
+.points .ptgrid li{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.points .ptgrid li:before{content:none}
+.points .ptgrid li:first-child{border-top:1px solid var(--line)}
+.points .ptgrid .hi{width:30px;height:30px}
+.points .ptgrid .hi svg{width:18px;height:18px}
+@media(min-width:720px){.pgrid{grid-template-columns:1fr 1fr}ul.chk.grid{grid-template-columns:1fr 1fr}.points ul.ptgrid{grid-template-columns:1fr 1fr}}
