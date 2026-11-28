@@ -1,0 +1,29 @@
+name: IndexNow
+# main に push されたら、公開を待ってから、前回から変わった面（sitemap の lastmod が新しい面）を IndexNow に送る
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages deploy
+        run: sleep 120
+      - name: Submit changed URLs to IndexNow
+        run: |
+          HOST=xn--rckp0c1m.jp
+          KEY=6946472f0a1ed65d4351dc112ba18948
+          # 変わった HTML だけ（初回や手動の実行は sitemap の全URL）
+          if git rev-parse HEAD~1 >/dev/null 2>&1 && [ "${{ github.event_name }}" = "push" ]; then
+            URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^404.html$' | sed -e 's#index.html$##' -e "s#^#https://$HOST/#" | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          else
+            URLS=$(curl -fsSL "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<\/\?loc>//g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          fi
+          echo "送る: $URLS"
+          if [ "$URLS" = "[]" ]; then echo "変わった面なし"; exit 0; fi
+          BODY=$(python3 -c "import json,sys;print(json.dumps({'host':'$HOST','key':'$KEY','keyLocation':'https://$HOST/$KEY.txt','urlList':json.loads(sys.argv[1])}))" "$URLS")
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
