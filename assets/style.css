@@ -133,3 +133,7 @@ h2.gh{border-left-color:var(--gc)}
 .cart{width:56px;height:56px;flex:none;color:var(--gc);fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;background:#f6f9fc;border-radius:12px;padding:4px}
 .cart .f{fill:currentColor;fill-opacity:.16;stroke:none}
 @media(min-width:560px){.cards.icg{grid-template-columns:1fr 1fr}}
+footer .fend{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+footer .fend .small{margin:0}
+.fmark{display:block;width:72px;height:72px;flex:none;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+@media(max-width:720px){footer .wrap{padding-bottom:70px}}
