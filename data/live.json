@@ -2011,57 +2011,57 @@
    "cats": {
     "men": {
      "label": "Men",
-     "final": false,
+     "final": true,
      "top": [
       {
        "pl": "1",
        "name": "Ilia MALININ",
        "nat": "USA",
-       "pts": "114.81",
+       "pts": "305.31",
        "s1": "1",
-       "s2": ""
+       "s2": "1"
       },
       {
        "pl": "2",
-       "name": "Shun SATO",
-       "nat": "JPN",
-       "pts": "96.78",
-       "s1": "2",
-       "s2": ""
+       "name": "Kevin AYMOZ",
+       "nat": "FRA",
+       "pts": "270.49",
+       "s1": "3",
+       "s2": "2"
       },
       {
        "pl": "3",
-       "name": "Kevin AYMOZ",
-       "nat": "FRA",
-       "pts": "94.15",
-       "s1": "3",
-       "s2": ""
+       "name": "Lukas BRITSCHGI",
+       "nat": "SUI",
+       "pts": "266.02",
+       "s1": "5",
+       "s2": "4"
       }
      ],
      "jpn": [
       {
-       "pl": "2",
-       "name": "Shun SATO",
-       "nat": "JPN",
-       "pts": "96.78",
-       "s1": "2",
-       "s2": ""
-      },
-      {
-       "pl": "10",
+       "pl": "5",
        "name": "Rio NAKATA",
        "nat": "JPN",
-       "pts": "82.62",
+       "pts": "258.05",
        "s1": "10",
-       "s2": ""
+       "s2": "3"
       },
       {
-       "pl": "11",
+       "pl": "8",
+       "name": "Shun SATO",
+       "nat": "JPN",
+       "pts": "248.51",
+       "s1": "2",
+       "s2": "9"
+      },
+      {
+       "pl": "12",
        "name": "Nozomu YOSHIOKA",
        "nat": "JPN",
-       "pts": "79.40",
+       "pts": "221.19",
        "s1": "11",
-       "s2": ""
+       "s2": "12"
       }
      ],
      "n": 12
@@ -2242,7 +2242,11 @@
   {
    "date": "2026-11-28",
    "text": "スケート.jp を開設しました。大会の日程と結果は ISU と日本スケート連盟の公式の発表から毎朝更新します。"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "NHK杯の結果（男子・女子・ペア・アイスダンス）を載せました。"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
