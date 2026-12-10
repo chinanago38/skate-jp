@@ -105,14 +105,6 @@
    "code": "gpjpn2026"
   },
   {
-   "name": "Grand Prix Final 2026",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "city": "Chongqing",
-   "nat": "CHN",
-   "code": "gpf2026"
-  },
-  {
    "name": "European Championships 2027",
    "start": "2027-01-27",
    "end": "2027-01-31",
@@ -2248,5 +2240,5 @@
    "text": "NHK杯の結果（男子・女子・ペア・アイスダンス）を載せました。"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-10"
 }
