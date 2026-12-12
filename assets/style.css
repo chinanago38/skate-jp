@@ -141,3 +141,5 @@ footer .fend .small{margin:0}
 .card .pph{display:flex;gap:6px;margin:0 0 6px}.card .pph img{flex:1 1 0;min-width:0;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:6px;background:var(--ice)}.card .pcr{font-size:10.5px;line-height:1.45;margin:0 0 6px;color:var(--sub)}.card .pcr a{color:var(--sub);text-decoration:underline}
 
 .hero .cap .jump{margin:8px 0 0;font-size:13.5px;line-height:1.8}.hero .cap .jump a{color:inherit;text-decoration:underline;white-space:nowrap}
+
+.card .pph a.pa{display:flex;gap:6px;flex:1 1 100%;min-width:0;-webkit-tap-highlight-color:rgba(22,119,201,.25)}
