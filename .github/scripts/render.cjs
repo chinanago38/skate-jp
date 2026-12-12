@@ -72,6 +72,18 @@ function blocks(live, today = todayJST()) {
       return p ? '<a class="ev" href="' + p + '">' + inner + '</a>' : '<div class="ev">' + inner + '</div>';
     }).join('') + '</div>' + src(live) };
   }
+  // トップ：これからの国内の大会（日本スケート連盟の日程・毎朝、過ぎた大会を外す）
+  const dm = DOMESTIC.filter(x => x.e >= today).sort((a, b) => a.s.localeCompare(b.s) || a.e.localeCompare(b.e));
+  if (dm.length) {
+    const card = x => {
+      const on = x.s <= today && x.e >= today; const soon = !on && (Date.parse(x.s) - Date.parse(today)) / 864e5 <= 21;
+      return '<a class="ev" href="' + esc(x.u) + '"' + rel() + '><div class="d"><b>' + Number(x.s.slice(5, 7)) + '/' + Number(x.s.slice(8)) + '</b><small>' + x.s.slice(0, 4) + '年</small></div><div class="t"><b>' + esc(x.n) + (on ? '<span class="badge">開催中</span>' : soon ? '<span class="badge soon">まもなく</span>' : '') + '</b><span>' + esc(jrange(x.s, x.e)) + '・' + esc(x.p) + '</span></div></a>';
+    };
+    const md2 = t => esc(t).replace(/\[([^\]]+)\]\((\/[^)]+)\)/g, '<a href="$2">$1</a>');
+    B['home-domestic'] = { title: 'これからの国内の大会（フィギュア・スピード）', html: '<div class="next">' + dm.slice(0, 4).map(card).join('') + '</div>' +
+      tbl('国内の大会の日程と会場（日本スケート連盟の日程表より）', ['大会', '種別', '日程', '会場', '放送・観戦の案内'], dm.map(x => [esc(x.n), esc(x.k), esc(jrange(x.s, x.e)), esc(x.p), x.tv ? md2(x.tv) : '—']), true) +
+      '<p class="src">出典：<a href="' + JSF + '/figure/event/"' + rel() + '>日本スケート連盟 イベントスケジュール（フィギュア）</a>・<a href="' + JSF + '/speed/event/"' + rel() + '>同（スピード）</a>・<a href="https://www.fujitv.co.jp/sports/skate/japan/index.html"' + rel() + '>フジテレビ 全日本フィギュア2026</a>（' + esc(jdate(DOMESTIC_CHECKED)) + 'に確かめた内容）。「—」は、放送・観戦の公式の案内を確認できていない大会です。日程は変わることがあるので、大会名のリンク先の公式の案内でご確認ください。</p>' };
+  }
   // トップ：最新の結果（新しい2大会）
   if (done.length) B['home-latest'] = { title: '最新の結果', html: done.slice(0, 2).map(e => resultTable(e, R[e.code], { junior: !/^Junior/.test(e.name) ? false : true })).join('') };
   // トップ：お知らせ（連盟の新着とサイトの更新）
@@ -101,9 +113,29 @@ function blocks(live, today = todayJST()) {
   for (const slug of Object.keys(PLAYERS)) if (per[slug]) B['player-' + slug] = { title: JA_NAME[PLAYERS[slug]] + '選手の最近の成績（2026-27シーズン）', html: tbl('ISU の公式結果より（新しい順）', ['日程', '大会', '種目', '順位', '点'], per[slug].reverse(), true) + src(live) };
   return B;
 }
+// 国内の大会（日本スケート連盟 イベントスケジュールの表・2026-12-12 確認）。過ぎた大会は毎朝の更新で自動的に外れる。足すときは公式の日程だけ
+const DOMESTIC_CHECKED = "2026-12-12";
+const JSF = "https://www.skatingjapan.or.jp";
+const DOMESTIC = [
+  { n: "第46回 全日本学生スピードスケート距離別選手権大会", k: "スピード", s: "2026-12-12", e: "2026-12-13", p: "群馬県渋川市（高崎健康福祉大学伊香保リンク）", u: JSF + "/speed/event/detail.php?id=2357" },
+  { n: "第95回 全日本フィギュアスケート選手権大会", k: "フィギュア", s: "2026-12-24", e: "2026-12-27", p: "大阪府門真市（東和薬品RACTABドーム）", u: JSF + "/figure/event/detail.php?id=2419", tv: "フジテレビ（地上波）・FOD（全競技ライブ配信）。入場料は3日間共通で6,000円〜20,000円（税込）。くわしくは[放送の面](/tv/)" },
+  { n: "第94回 全日本スピードスケート選手権大会", k: "スピード", s: "2026-12-28", e: "2026-12-30", p: "青森県八戸市（YSアリーナ八戸）", u: JSF + "/speed/event/detail.php?id=2358", tv: "BSフジ（12月28日〜30日 18:00〜19:00）・フジテレビ（12月30日 27:10〜28:10・関東ローカル）・FOD（全距離ライブ配信・無料）。くわしくは[放送の面](/tv/)" },
+  { n: "第99回 日本学生氷上競技選手権大会（フィギュア）", k: "フィギュア", s: "2027-01-07", e: "2027-01-10", p: "北海道苫小牧市（nepiaアイスアリーナ）", u: JSF + "/figure/event/detail.php?id=2340" },
+  { n: "第99回 日本学生氷上競技選手権大会（スピード）", k: "スピード", s: "2027-01-08", e: "2027-01-10", p: "北海道苫小牧市（苫小牧市ハイランドスポーツセンター）", u: JSF + "/speed/event/detail.php?id=2341" },
+  { n: "JOCジュニアオリンピックカップ 第50回 全日本ジュニアスピードスケート選手権大会", k: "スピード", s: "2027-01-15", e: "2027-01-17", p: "北海道釧路市（釧路市柳町スピードスケート場）", u: JSF + "/speed/event/detail.php?id=2361" },
+  { n: "第76回 全国高等学校スケート選手権大会（スピード）", k: "スピード", s: "2027-01-21", e: "2027-01-23", p: "群馬県渋川市（高崎健康福祉大学伊香保リンク）", u: JSF + "/speed/event/detail.php?id=2342" },
+  { n: "第76回 全国高等学校スケート選手権大会（フィギュア）", k: "フィギュア", s: "2027-01-23", e: "2027-01-25", p: "東京都江東区（田中貴金属アイスアリーナ）", u: JSF + "/figure/event/detail.php?id=2343" },
+  { n: "第81回 国民スポーツ大会冬季大会 スケート競技会（スピード）", k: "スピード", s: "2027-01-27", e: "2027-01-30", p: "岐阜県恵那市（岐阜県クリスタルパーク恵那スケート場）", u: JSF + "/speed/event/detail.php?id=2344" },
+  { n: "第47回 全国中学校スケート大会（スピード）", k: "スピード", s: "2027-01-30", e: "2027-02-02", p: "長野県長野市（エムウェーブ）", u: JSF + "/speed/event/detail.php?id=2347" },
+  { n: "第47回 全国中学校スケート大会（フィギュア）", k: "フィギュア", s: "2027-01-31", e: "2027-02-03", p: "長野県長野市（長野市若里多目的スポーツアリーナ）", u: JSF + "/figure/event/detail.php?id=2348" },
+  { n: "第81回 国民スポーツ大会冬季大会 スケート競技会（フィギュア）", k: "フィギュア", s: "2027-02-05", e: "2027-02-08", p: "山梨県甲府市（小瀬スポーツ公園アイスアリーナ）", u: JSF + "/figure/event/detail.php?id=2345" },
+  { n: "2026/27 全日本選抜スピードスケート競技会 渋川伊香保大会", k: "スピード", s: "2027-02-06", e: "2027-02-07", p: "群馬県渋川市（高崎健康福祉大学伊香保リンク）", u: JSF + "/speed/event/detail.php?id=2356" },
+  { n: "第33回 全日本シンクロナイズドスケーティング選手権大会", k: "フィギュア（シンクロ）", s: "2027-02-13", e: "2027-02-14", p: "東京都江東区（田中貴金属アイスアリーナ）", u: JSF + "/figure/event/detail.php?id=2420" },
+  { n: "第17回 全国高等学校選抜スピードスケート競技会", k: "スピード", s: "2027-02-20", e: "2027-02-21", p: "北海道帯広市（明治北海道十勝オーバル）", u: JSF + "/speed/event/detail.php?id=2363" },
+];
 // どの面にどの欄を置くか
 const PAGES = {
-  '/': ['home-week', 'home-latest', 'home-news', 'home-season'], '/grand-prix/': ['gp-results'], '/grand-prix-final/': ['gpf-results'],
+  '/': ['home-week', 'home-domestic', 'home-latest', 'home-news', 'home-season'], '/grand-prix/': ['gp-results'], '/grand-prix-final/': ['gpf-results'],
   '/four-continents/': ['fc-results'], '/worlds/': ['wc-results'], '/world-team-trophy/': ['wtt-results'], '/junior/': ['junior-results'],
   '/players/': ['jpn-season'], ...Object.fromEntries(Object.keys(PLAYERS).map(s => ['/players/' + s + '/', ['player-' + s]])),
 };
