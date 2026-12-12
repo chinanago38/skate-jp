@@ -137,3 +137,5 @@ footer .fend{display:flex;align-items:flex-end;justify-content:space-between;gap
 footer .fend .small{margin:0}
 .fmark{display:block;width:72px;height:72px;flex:none;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 @media(max-width:720px){footer .wrap{padding-bottom:70px}}
+
+.card .pph{display:flex;gap:6px;margin:0 0 6px}.card .pph img{flex:1 1 0;min-width:0;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:6px;background:var(--ice)}.card .pcr{font-size:10.5px;line-height:1.45;margin:0 0 6px;color:var(--sub)}.card .pcr a{color:var(--sub);text-decoration:underline}
