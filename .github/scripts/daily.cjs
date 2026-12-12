@@ -13,7 +13,11 @@ const read = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT,
 const write = (f, v) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), v); };
 const fileOf = p => p === '/' ? 'index.html' : p.slice(1) + 'index.html';
 // ISU の一覧のカードに出ない大会（開催中のカードなど）の予備。ISU のカレンダーと結果の目次で確かめ済み
-const BASE = [{ name: 'Grand Prix NHK Trophy 2026', start: '2026-11-27', end: '2026-11-29', city: 'Tokyo', nat: 'JPN', code: 'gpjpn2026' }];
+const BASE = [
+  { name: 'Grand Prix NHK Trophy 2026', start: '2026-11-27', end: '2026-11-29', city: 'Tokyo', nat: 'JPN', code: 'gpjpn2026' },
+  // 2026-12-12 ISU の一覧は開催初日（12/10）にグランプリファイナルのカードを外した。日程は 11/28 の一覧で確かめ済み（重慶・12/10〜12/12）
+  { name: 'Grand Prix Final 2026', start: '2026-12-10', end: '2026-12-12', city: 'Chongqing', nat: 'CHN', code: 'gpf2026' },
+];
 
 (async () => {
   const today = R.todayJST();
@@ -21,6 +25,9 @@ const BASE = [{ name: 'Grand Prix NHK Trophy 2026', start: '2026-11-27', end: '2
   let events = await S.events();
   if (!events.length) throw new Error('ISU の大会一覧から大会が1件も読めなかった');
   for (const b of BASE) if (!events.some(e => e.code === b.code)) events.push(b);
+  // ISU の一覧から消えた大会でも、前に持っていた日程の「開始日〜終了日＋1日」の間は残す（開催中の大会が「今週の大会」から消えるのを防ぐ）。過ぎた大会は今までどおり外れる
+  const dayAfter = R.todayJST(new Date(Date.now() - 864e5));
+  for (const o of (old.events || [])) if (o.code && o.end >= dayAfter && !events.some(e => e.code === o.code)) { events.push(o); console.log('一覧に無いが日程どおり残した: ' + o.name); }
   events.sort((a, b) => a.start.localeCompare(b.start));
   const notes = [...(old.notes || [])];
   // 日程・会場の変更はお知らせに残す
