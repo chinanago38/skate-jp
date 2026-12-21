@@ -2556,16 +2556,16 @@
  },
  "news": [
   {
+   "id": "320",
+   "date": "2026-12-21",
+   "title": "2026-27シーズン フィギュアスケート国際競技会 派遣選手選考基準 選考対象選手の公開について",
+   "url": "https://www.skatingjapan.or.jp/whatsnew/detail.php?id=320"
+  },
+  {
    "id": "319",
    "date": "2026-12-16",
    "title": "2026/27 フィギュアスケート国際競技会派遣選手団",
    "url": "https://www.skatingjapan.or.jp/whatsnew/detail.php?id=319"
-  },
-  {
-   "id": "318",
-   "date": "2026-11-27",
-   "title": "ISU グランプリ NHK杯国際フィギュアスケート競技大会 欠場のお知らせ（吉田唄菜・森田真沙也組）",
-   "url": "https://www.skatingjapan.or.jp/whatsnew/detail.php?id=318"
   }
  ],
  "notes": [
@@ -2582,5 +2582,5 @@
    "text": "グランプリファイナルの結果（男子・女子・ペア・アイスダンス・ジュニア）を載せました。"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-22"
 }
